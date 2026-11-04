@@ -1,0 +1,28 @@
+
+body {
+    width: 250px;
+    padding: 15px;
+    font-family: Arial, sans-serif;
+}
+
+h2 {
+    margin-top: 0;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    cursor: pointer;
+}
+
+button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+#status {
+    margin-top: 12px;
+    font-size: 13px;
+    color: #555;
+    overflow-wrap: anywhere;
+}
