@@ -11,3 +11,6 @@ py -m pip install libretranslate
 
 dir "%APPDATA%\Python\Python313\Scripts\libretranslate*"
 "%APPDATA%\Python\Python313\Scripts\libretranslate.exe" --load-only en,hu
+
+//Indítás - Otthon
+"C:\Users\paszti\AppData\Local\Programs\Python\Python310\Scripts\libretranslate.exe" --load-only en,hu
